@@ -39,8 +39,6 @@
 
 ## Projects
 
-## Projects
-
 | Project | Description |
 | --- | --- |
 | **[Scout Inventory App](https://github.com/DaniVrt/YOUR-REPO-NAME)** | Web app to track and manage my Scout group's equipment, backed by Supabase. |
