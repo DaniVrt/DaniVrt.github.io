@@ -17,7 +17,7 @@ NAME = "Daniel Veraart"
 HANDLE = "@DaniVrt"
 INITIALS = "DV"  # shown in the avatar circle
 TAGLINE = "CS student at EKPA 3rd Year. I build things, self-hosting apps."
-CHIPS = ["C++", "Supabase", "SQL", "Linux"]
+CHIPS = ["C++", "Python", "SQL", "Linux"]
 STAT_VALUE = "EKPA"             # big number on the right (type a star count here if you like)
 STAT_LABEL = "COMPUTER SCIENCE"  # small caption under it
 
