@@ -44,7 +44,7 @@
 
 | Project | Description |
 | --- | --- |
-| **[Scout Inventory App](https://github.com/DaniVrt/YOUR-REPO-NAME)** | Web app to track and manage my Scout group's equipment, backed by Supabase. |
+| **[Scout Inventory App](https://inventory-app.techscouts.workers.dev/)** | Web app to track and manage my Scout group's equipment, backed by Supabase. |
 | **Home server** | Self-hosting setup on an old PC (Cockpit, my own services, possibly a self-hosted Postgres). |
 
 
