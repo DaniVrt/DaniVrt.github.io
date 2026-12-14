@@ -1,11 +1,23 @@
+<p align="center">
+  <img src="assets/hero.svg" alt="Daniel Veraart - profile card" width="100%" />
+</p>
+
+<br>
+
+## The city I built this year
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-green.svg">
+  <source media="(prefers-color-scheme: light)" srcset="profile-3d-contrib/profile-green.svg">
+  <img alt="My GitHub contributions as a 3D city" src="profile-3d-contrib/profile-night-green.svg" width="100%">
+</picture>
+
+<p align="center"><sub>Every building is a day; taller means more contributions.</sub></p>
 
 <p align="center">
   <img src="assets/chess.svg" alt="Chess position: Ruy Lopez" width="420" />
 </p>
 
-<p align="center">
-  <img src="assets/hero.svg" alt="Daniel Veraart - profile card" width="100%" />
-</p>
 
 ## About me
 
