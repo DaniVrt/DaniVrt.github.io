@@ -14,10 +14,6 @@
 
 <p align="center"><sub>Every building is a day; taller means more contributions.</sub></p>
 
-<p align="center">
-  <img src="assets/chess.svg" alt="Chess position: Ruy Lopez" width="420" />
-</p>
-
 
 ## About me
 
@@ -26,6 +22,11 @@
 - 🏠 Turning an old PC into a **24/7 home server** to self-host my own projects
 - 🐧 Daily-driving **Linux** (Omarchy / Hyprland)
 - 🇬🇷 Greek / English
+
+## My favorite chess game:
+<p align="center">
+  <img src="assets/chess.svg" alt="Chess position: Ruy Lopez" width="420" />
+</p>
 
 ## Badges
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
