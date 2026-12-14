@@ -50,5 +50,4 @@
 ## Get in touch
 
 - GitHub: [@DaniVrt](https://github.com/DaniVrt)
-- Email: your-email@example.com
-- LinkedIn: [your-profile](https://www.linkedin.com/in/your-profile)
+- LinkedIn: [your-profile](https://www.linkedin.com/in/daniel-veraart-0313b5450/)
