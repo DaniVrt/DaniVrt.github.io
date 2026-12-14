@@ -1,3 +1,8 @@
+
+<p align="center">
+  <img src="assets/chess.svg" alt="Chess position: Ruy Lopez" width="420" />
+</p>
+
 <p align="center">
   <img src="assets/hero.svg" alt="Daniel Veraart - profile card" width="100%" />
 </p>
@@ -29,11 +34,6 @@
 | **[Scout Inventory App](https://github.com/DaniVrt/YOUR-REPO-NAME)** | Web app to track and manage my Scout group's equipment, backed by Supabase. |
 | **Home server** | Self-hosting setup on an old PC (Cockpit, my own services, possibly a self-hosted Postgres). |
 
-## Game in progress
-
-<p align="center">
-  <img src="assets/chess.svg" alt="Chess position: Ruy Lopez" width="420" />
-</p>
 
 ## Get in touch
 
