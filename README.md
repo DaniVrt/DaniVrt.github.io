@@ -49,5 +49,5 @@
 
 ## Get in touch
 
-- GitHub: [@DaniVrt](https://github.com/DaniVrt)
-- LinkedIn: [your-profile](https://www.linkedin.com/in/daniel-veraart-0313b5450/)
+- GitHub: [DaniVrt](https://github.com/DaniVrt)
+- LinkedIn: [Daniel Veraart](https://www.linkedin.com/in/daniel-veraart-0313b5450/)
